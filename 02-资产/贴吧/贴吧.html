@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf-8><title>ScreenStory · 贴吧场景</title>
+<style>body{font:15px "Microsoft YaHei";margin:24px auto;background:#eef3fa;color:#19355a;max-width:1280px}canvas{width:100%;box-shadow:0 4px 18px #17365225}input,button,select{font:inherit;padding:6px;border:1px solid #91aaca;margin:6px 8px 12px 3px}button{background:#235bb0;color:white;cursor:pointer}</style>
+<h2>百度贴吧 · 2008 年风格</h2>
+吧名 <input id="barname" value="视频制作" size="10" maxlength="8">作者 <input id="author" value="驯鸽" size="10" maxlength="4">时间 <input id="stamp" value="2008-06-19 20:06" maxlength="16">
+<select id="mode"><option value="edit">发帖页</option><option value="post">帖子页</option></select><button id="save">导出 PNG</button>离线场景，内容只在本页预览。<br>
+标题 <input id="subject" size="39" maxlength="32" value="千禧网络怪谈是怎么做出来的？">正文 <input id="content" size="58" maxlength="36" value="鼠标会动，QQ 还能自己打字，用的什么软件？求教！">
+<canvas id="page" width="1280" height="665"></canvas>
+<script src="tieba.js"></script><script>
+const el=id=>document.getElementById(id)
+function draw(){drawTieba(el('page').getContext('2d'),...['mode','subject','content','author','barname','stamp'].map(id=>el(id).value))}
+document.oninput=draw;draw()
+el('save').onclick=()=>{let a=document.createElement('a');a.download='贴吧-'+el('mode').selectedOptions[0].text+'.png';a.href=el('page').toDataURL();a.click()}
+</script>

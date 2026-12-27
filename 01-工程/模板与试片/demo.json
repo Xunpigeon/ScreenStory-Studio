@@ -1,0 +1,374 @@
+{
+  "title": "夜班 · 走廊尽头",
+  "desktop": {
+    "date": "2008-07-16T23:58:40",
+    "sky": "#1263bb",
+    "grass": "#648b2d",
+    "wallpaper": "",
+    "bar": "#1555c8",
+    "pointer": "#ffffff",
+    "user": "林晓",
+    "hospital": "江州市第二人民医院"
+  },
+  "apps": [
+    {
+      "id": "chat",
+      "name": "院内通",
+      "x": 347,
+      "y": 92,
+      "w": 530,
+      "h": 490,
+      "iconX": 48,
+      "iconY": 54
+    },
+    {
+      "id": "ward",
+      "name": "住院管理",
+      "x": 120,
+      "y": 70,
+      "w": 692,
+      "h": 514,
+      "iconX": 48,
+      "iconY": 157
+    },
+    {
+      "id": "emr",
+      "name": "电子病历",
+      "x": 130,
+      "y": 88,
+      "w": 692,
+      "h": 514,
+      "iconX": 48,
+      "iconY": 260
+    },
+    {
+      "id": "light",
+      "name": "照明控制",
+      "x": 160,
+      "y": 65,
+      "w": 692,
+      "h": 514,
+      "iconX": 48,
+      "iconY": 363
+    },
+    {
+      "id": "files",
+      "name": "我的电脑",
+      "x": 120,
+      "y": 112,
+      "w": 692,
+      "h": 514,
+      "iconX": 48,
+      "iconY": 466
+    },
+    {
+      "id": "photo",
+      "name": "图片查看器",
+      "x": 220,
+      "y": 100,
+      "w": 692,
+      "h": 514,
+      "iconX": 48,
+      "iconY": 569
+    }
+  ],
+  "people": [
+    {
+      "name": "林晓",
+      "role": "住院部 · 夜班",
+      "color": "#477fa3",
+      "avatar": ""
+    },
+    {
+      "name": "周师傅",
+      "role": "后勤科 · 值班室",
+      "color": "#388773",
+      "avatar": ""
+    },
+    {
+      "name": "陈医生",
+      "role": "内科",
+      "color": "#875989",
+      "avatar": ""
+    }
+  ],
+  "messages": [
+    {
+      "who": "周师傅",
+      "text": "小林，今晚你值班？",
+      "time": "23:57",
+      "to": "林晓"
+    }
+  ],
+  "patients": [
+    {
+      "name": "沈秋兰",
+      "bed": "607",
+      "id": "0807106",
+      "age": "61",
+      "status": "已出院",
+      "diagnosis": "眩晕待查",
+      "note": "7 月 16 日 15:30 办理出院。家属接回，嘱一周后复诊。"
+    },
+    {
+      "name": "唐文",
+      "bed": "608",
+      "id": "0807119",
+      "age": "42",
+      "status": "住院",
+      "diagnosis": "急性胃炎",
+      "note": "夜间观察腹痛情况。"
+    }
+  ],
+  "lights": [
+    {
+      "name": "一层 门诊",
+      "on": false
+    },
+    {
+      "name": "二层 检验科",
+      "on": false
+    },
+    {
+      "name": "三层 外科",
+      "on": true
+    },
+    {
+      "name": "四层 内科",
+      "on": true
+    },
+    {
+      "name": "五层 病房",
+      "on": true
+    },
+    {
+      "name": "六层 西走廊",
+      "on": true
+    }
+  ],
+  "files": [
+    {
+      "name": "交接班",
+      "folder": "C:",
+      "kind": "dir",
+      "data": ""
+    },
+    {
+      "name": "夜班.txt",
+      "folder": "C:/交接班",
+      "kind": "txt",
+      "data": "西走廊灯控已改为手动。\n夜间请联系后勤科。"
+    },
+    {
+      "name": "院区.bmp",
+      "folder": "C:",
+      "kind": "image",
+      "data": ""
+    }
+  ],
+  "audio": [
+    {
+      "name": "背景音乐",
+      "src": "",
+      "start": 0,
+      "end": 0,
+      "volume": 0.3,
+      "loop": true
+    },
+    {
+      "name": "环境底噪",
+      "src": "case",
+      "start": 0,
+      "end": 0,
+      "volume": 0.14,
+      "loop": true
+    }
+  ],
+  "mix": {
+    "key": 0.55,
+    "click": 0.65,
+    "notify": 0.6
+  },
+  "events": [
+    {
+      "op": "move",
+      "ms": 850,
+      "x": 48,
+      "y": 54
+    },
+    {
+      "op": "click",
+      "ms": 200,
+      "action": "open:chat"
+    },
+    {
+      "op": "sound",
+      "ms": 650,
+      "id": "knock",
+      "volume": 0.65
+    },
+    {
+      "op": "wait",
+      "ms": 900
+    },
+    {
+      "op": "receive",
+      "ms": 1700,
+      "who": "周师傅",
+      "text": "六楼西走廊的灯，能帮我关一下吗？",
+      "sound": ""
+    },
+    {
+      "op": "move",
+      "ms": 600,
+      "x": 500,
+      "y": 503
+    },
+    {
+      "op": "click",
+      "ms": 120,
+      "action": "input:chat"
+    },
+    {
+      "op": "type",
+      "ms": 2350,
+      "text": "好，我去看看。",
+      "ime": true,
+      "jitter": 0.38,
+      "pause": 180
+    },
+    {
+      "op": "send",
+      "ms": 850
+    },
+    {
+      "op": "move",
+      "ms": 850,
+      "x": 48,
+      "y": 363
+    },
+    {
+      "op": "click",
+      "ms": 1200,
+      "action": "open:light"
+    },
+    {
+      "op": "move",
+      "ms": 750,
+      "x": 735,
+      "y": 470
+    },
+    {
+      "op": "click",
+      "ms": 1400,
+      "action": "toggle:5"
+    },
+    {
+      "op": "receive",
+      "ms": 1400,
+      "who": "周师傅",
+      "text": "等等，607 还有人吗？"
+    },
+    {
+      "op": "move",
+      "ms": 700,
+      "x": 48,
+      "y": 157
+    },
+    {
+      "op": "click",
+      "ms": 1800,
+      "action": "open:ward"
+    },
+    {
+      "op": "move",
+      "ms": 700,
+      "x": 346,
+      "y": 204
+    },
+    {
+      "op": "click",
+      "ms": 2300,
+      "action": "patient:0"
+    },
+    {
+      "op": "receive",
+      "ms": 2800,
+      "who": "周师傅",
+      "text": "她刚刚又把灯打开了。"
+    },
+    {
+      "op": "open",
+      "ms": 900,
+      "id": "light"
+    },
+    {
+      "op": "light",
+      "ms": 1800,
+      "index": 5,
+      "on": true
+    }
+  ],
+  "bind": {
+    "click": "mouse",
+    "keys": [
+      "key0",
+      "key1",
+      "key2",
+      "key3"
+    ],
+    "notify": "sms"
+  },
+  "modules": [
+    {
+      "name": "关灯后收到消息",
+      "events": [
+        {
+          "op": "move",
+          "ms": 750,
+          "x": 735,
+          "y": 470
+        },
+        {
+          "op": "click",
+          "ms": 1400,
+          "action": "toggle:5"
+        },
+        {
+          "op": "receive",
+          "ms": 1400,
+          "who": "周师傅",
+          "text": "等等，607 还有人吗？"
+        }
+      ]
+    },
+    {
+      "name": "回复并发送",
+      "events": [
+        {
+          "op": "move",
+          "ms": 600,
+          "x": 500,
+          "y": 503
+        },
+        {
+          "op": "click",
+          "ms": 120,
+          "action": "input:chat"
+        },
+        {
+          "op": "type",
+          "ms": 2350,
+          "text": "好，我去看看。",
+          "ime": true,
+          "jitter": 0.38,
+          "pause": 180
+        },
+        {
+          "op": "send",
+          "ms": 850
+        }
+      ]
+    }
+  ]
+}

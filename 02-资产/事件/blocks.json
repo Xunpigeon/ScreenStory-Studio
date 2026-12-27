@@ -1,0 +1,330 @@
+[
+ {
+  "name": "日常 · 桌面右键刷新",
+  "events": [
+   {
+    "op": "move",
+    "ms": 477,
+    "x": 626,
+    "y": 350,
+    "bend": 17
+   },
+   {
+    "op": "click",
+    "ms": 326,
+    "action": "context"
+   },
+   {
+    "op": "move",
+    "ms": 280,
+    "x": 714,
+    "y": 402,
+    "bend": -4
+   },
+   {
+    "op": "click",
+    "ms": 622,
+    "action": "refresh",
+    "double": false
+   }
+  ]
+ },
+ {
+  "name": "聊天 · 八次递增催灯",
+  "events": [
+   {
+    "op": "click",
+    "action": "open:chat",
+    "ms": 460
+   },
+   {
+    "op": "receive",
+    "who": "未登记用户",
+    "text": "开灯",
+    "sound": "",
+    "ms": 3000
+   },
+   {
+    "op": "receive",
+    "who": "未登记用户",
+    "text": "开灯开灯",
+    "sound": "",
+    "ms": 2500
+   },
+   {
+    "op": "receive",
+    "who": "未登记用户",
+    "text": "开灯开灯开灯",
+    "sound": "",
+    "ms": 2000
+   },
+   {
+    "op": "receive",
+    "who": "未登记用户",
+    "text": "开灯开灯开灯开灯",
+    "sound": "",
+    "ms": 1500
+   },
+   {
+    "op": "receive",
+    "who": "未登记用户",
+    "text": "开灯开灯开灯开灯开灯",
+    "sound": "",
+    "ms": 1200
+   },
+   {
+    "op": "receive",
+    "who": "未登记用户",
+    "text": "开灯开灯开灯开灯开灯开灯",
+    "sound": "",
+    "ms": 1100
+   },
+   {
+    "op": "receive",
+    "who": "未登记用户",
+    "text": "开灯开灯开灯开灯开灯开灯开灯",
+    "sound": "",
+    "ms": 920
+   },
+   {
+    "op": "receive",
+    "who": "未登记用户",
+    "text": "开灯开灯开灯开灯开灯开灯开灯开灯",
+    "sound": "",
+    "ms": 930
+   }
+  ]
+ },
+ {
+  "name": "聊天 · 输入后犹豫撤回",
+  "events": [
+   {
+    "op": "click",
+    "action": "open:chat",
+    "ms": 460
+   },
+   {
+    "op": "click",
+    "action": "edit:chat",
+    "ms": 460
+   },
+   {
+    "op": "type",
+    "text": "刘姐我有点害怕",
+    "ms": 2300,
+    "jitter": 0.27,
+    "ime": true,
+    "pause": 170
+   },
+   {
+    "op": "wait",
+    "ms": 1450
+   },
+   {
+    "op": "erase",
+    "count": 7,
+    "ms": 910,
+    "jitter": 0.24
+   }
+  ]
+ },
+ {
+  "name": "聊天 · 光标从关闭键移开",
+  "events": [
+   {
+    "op": "click",
+    "action": "open:chat",
+    "ms": 460
+   },
+   {
+    "op": "move",
+    "x": 922,
+    "y": 71,
+    "ms": 800,
+    "bend": 14
+   },
+   {
+    "op": "wait",
+    "ms": 2000
+   },
+   {
+    "op": "move",
+    "x": 504,
+    "y": 598,
+    "ms": 880,
+    "bend": -14
+   }
+  ]
+ },
+ {
+  "name": "镜头 · 右下角时钟与日历",
+  "events": [
+   {
+    "op": "move",
+    "x": 980,
+    "y": 748,
+    "ms": 730
+   },
+   {
+    "op": "click",
+    "action": "calendar",
+    "ms": 460,
+    "double": true
+   },
+   {
+    "op": "lens",
+    "x": 450,
+    "y": 278,
+    "scale": 1.52,
+    "ms": 1050
+   },
+   {
+    "op": "wait",
+    "ms": 2700
+   },
+   {
+    "op": "lens",
+    "x": 512,
+    "y": 384,
+    "scale": 1,
+    "ms": 1050
+   },
+   {
+    "op": "click",
+    "action": "dismiss",
+    "ms": 460
+   }
+  ]
+ },
+ {
+  "name": "镜头 · 重点推近再还原",
+  "events": [
+   {
+    "op": "lens",
+    "x": 512,
+    "y": 384,
+    "scale": 1.46,
+    "ms": 1050
+   },
+   {
+    "op": "wait",
+    "ms": 3200
+   },
+   {
+    "op": "lens",
+    "x": 512,
+    "y": 384,
+    "scale": 1,
+    "ms": 1050
+   }
+  ]
+ },
+ {
+  "name": "声音 · 三次钢琴重音",
+  "events": [
+   {
+    "op": "sound",
+    "id": "sting",
+    "volume": 0.24,
+    "ms": 1500
+   },
+   {
+    "op": "sound",
+    "id": "chord",
+    "volume": 0.27,
+    "ms": 1800
+   },
+   {
+    "op": "sound",
+    "id": "fall",
+    "volume": 0.36,
+    "ms": 4300
+   }
+  ]
+ },
+ {
+  "name": "照明 · 仅留走廊东侧并保存",
+  "events": [
+   {
+    "op": "click",
+    "action": "open:light",
+    "ms": 460
+   },
+   {
+    "op": "light",
+    "index": 1,
+    "on": false,
+    "ms": 380
+   },
+   {
+    "op": "light",
+    "index": 0,
+    "on": true,
+    "ms": 380
+   },
+   {
+    "op": "click",
+    "action": "plan",
+    "ms": 1700
+   },
+   {
+    "op": "click",
+    "action": "close:light",
+    "ms": 460
+   }
+  ]
+ },
+ {
+  "name": "收尾 · 好呀与淡黑",
+  "events": [
+   {
+    "op": "click",
+    "action": "open:chat",
+    "ms": 460
+   },
+   {
+    "op": "click",
+    "action": "edit:chat",
+    "ms": 460
+   },
+   {
+    "op": "type",
+    "ms": 1760,
+    "text": "好呀",
+    "phrase": "hao ya",
+    "ime": true,
+    "jitter": 0.13,
+    "pause": 0
+   },
+   {
+    "op": "type",
+    "ms": 300,
+    "text": "。",
+    "ime": false
+   },
+   {
+    "op": "send",
+    "ms": 4300
+   },
+   {
+    "op": "move",
+    "ms": 740,
+    "x": 806,
+    "y": 536,
+    "bend": -3
+   },
+   {
+    "op": "dim",
+    "ms": 7800,
+    "strength": 1,
+    "hold": true,
+    "sound": "mute",
+    "volume": 0
+   },
+   {
+    "op": "wait",
+    "ms": 850
+   }
+  ]
+ }
+]

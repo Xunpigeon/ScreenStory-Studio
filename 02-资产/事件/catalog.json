@@ -1,0 +1,17 @@
+[
+ {
+  "id": "demo",
+  "name": "夜班 · 走廊尽头",
+  "events": 21,
+  "duration": 60000,
+  "chapters": [
+   {
+    "name": "示例",
+    "start": 0,
+    "index": 0,
+    "until": 21,
+    "end": 60000
+   }
+  ]
+ }
+]

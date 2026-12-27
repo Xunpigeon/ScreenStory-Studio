@@ -1,0 +1,55 @@
+All samples trimmed, normalized and transcoded to Ogg Vorbis. Include attribution for CC BY sounds in published works.
+case · 主机运转 · 硬盘寻道 | CC0 / Public domain | https://freesound.org/people/dav0r/sounds/381258/
+fan · 台式机风扇 · 低转 | CC0 / Public domain | https://freesound.org/people/FOSSarts/sounds/740439/
+fan2 · 台式机风扇 · 高频 | CC0 / Public domain | https://freesound.org/people/FOSSarts/sounds/740546/
+disk · 软驱读盘 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Floppy_drive_sounds.ogg
+cdrom · 光驱震动 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Computer_cd_recorder_badly_fixed_mid_copy.ogg
+knock · 好友上线 · 木门三叩 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg
+door · 敲门 · 急促三声 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg
+sms · 消息 · 6210 双滴 | Sound #841259 by Phil Strahl (PixelProphecy) CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ | https://freesound.org/people/PixelProphecy/sounds/841259/
+ring · 短信 · 连续两组 | Sound #841259 by Phil Strahl (PixelProphecy) CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ | https://freesound.org/people/PixelProphecy/sounds/841259/
+radio · 手机来电 · 电磁干扰 | HerbertBoland CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ | https://freesound.org/people/HerbertBoland/sounds/28242/
+watch · 电子表 · 单滴 | CC0 / Public domain | https://freesound.org/people/atiliobaez/sounds/263475/
+mouse · 鼠标 · 单击 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Computer_mouse_single_click.ogg
+double · 鼠标 · 双击 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Computer_mouse_double_click.ogg
+key0 · 键盘 · 1 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Computer_keyboard.ogg
+key1 · 键盘 · 2 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Computer_keyboard.ogg
+key2 · 键盘 · 3 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Computer_keyboard.ogg
+key3 · 键盘 · 4 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Computer_keyboard.ogg
+typing · 连续打字 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Computer_keyboard.ogg
+zap · 高压线 · 电流滋滋声 | CC0 / Public domain | https://freesound.org/people/el_boss/sounds/740198/
+arc · 电弧 · 雅各布梯 | Halleck CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ | https://freesound.org/people/Halleck/sounds/19486/
+crt · 显像管 · 关机余响 | firefreak CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ | https://freesound.org/people/firefreak/sounds/65399/
+Wallpaper: Xp Reloaded (500px #67866923), 2014, author not listed on Commons. https://commons.wikimedia.org/wiki/File:Xp_Reloaded_(67866923).jpeg CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ Displayed with center crop.
+System icons: Tango Icon Theme 0.8.90, public domain, see tango-license.txt. https://packages.debian.org/bookworm/tango-icon-theme
+许静档案照为用户提供的参考链接原图，仅收录于人物工程。公开使用前请确认照片与肖像授权。
+
+《不要关灯》本地试映版与扩展素材
+QQ2006 by mengkunsoft https://github.com/mengkunsoft/QQ2006 commit 2dce4e47beb9b55494c492a6cf6e2c01eb77dbe3
+选用了 qq.png、BackgroundC.png，8 个音频文件转为 Ogg，正片使用 msg。原仓库要求保留出处。腾讯原有图标、音效及标识未核实可公开发行的许可。
+Windows UI Assets by bartekl1 https://github.com/bartekl1/windows-ui-assets commit 21970f48b8f66b4d44742cb30388c1454512d681
+Windows XP Bliss.bmp、shell32 部分图标与 5 个系统声音。非官方收集，微软原始素材发行许可未确认。仅作本地试映。请在对外发行前核实或更换。
+音乐均做了转码、响度调整及淡入淡出。
+Dark Atmospheric Drone (Time-Stretched, Seamless Loop) by kkenny101 https://freesound.org/people/kkenny101/sounds/865550/ CC0
+Postapocalyptic Drone by Breviceps https://freesound.org/people/Breviceps/sounds/452999/ CC0
+Peaceful Simple Piano by TheoJT https://freesound.org/people/TheoJT/sounds/510949/ CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ，使用开头约 23.5 秒。
+
+
+V2
+sting · 低琴 · 阴影 | CC0 / Public domain | https://freesound.org/people/MathewHenry/sounds/636188/
+chord · 低琴 · 重音 | CC0 / Public domain | https://freesound.org/people/MathewHenry/sounds/636191/
+fall · 低琴 · 下沉 | CC0 / Public domain | https://freesound.org/people/MathewHenry/sounds/636187/
+strings · 弦乐渐强 | CC0 / Public domain | https://freesound.org/people/MathewHenry/sounds/684799/
+tense · 悬疑弦乐 | tyops CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ | https://freesound.org/people/tyops/sounds/402079/
+wheel · 滚轮实录 | Ricmorth CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ | https://freesound.org/people/Ricmorth/sounds/403421/
+rise · 紧张渐起 | CC0 / Public domain | https://freesound.org/people/sonically_sound/sounds/628253/
+night · 短促悬疑 | CC0 / Public domain | https://freesound.org/people/xkeril/sounds/706752/
+V3 · Additional cuts of a keyboard recording, assigned by timbre.
+tap0 · 实体按键 · 5 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Computer_keyboard.ogg
+tap1 · 实体按键 · 6 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Computer_keyboard.ogg
+tap2 · 实体按键 · 7 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Computer_keyboard.ogg
+tap3 · 实体按键 · 8 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Computer_keyboard.ogg
+tap4 · 实体按键 · 9 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Computer_keyboard.ogg
+tap5 · 实体按键 · 10 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Computer_keyboard.ogg
+tap6 · 实体按键 · 11 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Computer_keyboard.ogg
+tap7 · 实体按键 · 12 | CC0 / Public domain | https://commons.wikimedia.org/wiki/File:Computer_keyboard.ogg

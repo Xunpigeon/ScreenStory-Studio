@@ -1,0 +1,3 @@
+[mcp_servers.screenstory]
+command = 'python'
+args = ['/path/to/ScreenStory-Studio/05-引擎/MCP/bridge.py']
