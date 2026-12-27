@@ -3,6 +3,12 @@
 
 [下载 ZIP](https://github.com/Xunpigeon/ScreenStory-Studio/archive/refs/heads/main.zip) · 解压后打开 `02-资产/素材一览.html` 可浏览图片、试听提示音。
 
+## 给 AI 的制作技能
+
+请先读 [ScreenStory 导演技能](skills/screenstory-director/SKILL.md)。其中整理了程序化拼音输入、真实键声去重、鼠标焦点、窗口遮挡、事件和声音联动、MCP 与成片验收。可在 [验收手册](skills/screenstory-director/references/qa.md) 查看键声检查器用法。
+
+Codex 用户可把整个 `skills/screenstory-director` 文件夹放到 `~/.codex/skills/`，保留 references、agents 和 scripts 子目录。重启客户端后用 `$screenstory-director` 指定技能。其他 AI 可直接按仓库里的 Markdown 操作。
+
 ## 本地启动
 使用 Python 3.10 或更高版本，在仓库根目录执行 `python -X utf8 05-引擎/服务/studio.py`。浏览器打开 http://127.0.0.1:18089 。导出另需安装 Google Chrome、可从 PATH 调用的 FFmpeg 以及 Python 的 playwright 包。导出目录为 03-视频/导出。
 

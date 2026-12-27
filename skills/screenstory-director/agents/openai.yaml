@@ -1,0 +1,7 @@
+interface:
+  display_name: "屏幕电影导演"
+  short_description: "在 ScreenStory Studio 编排电脑屏幕叙事、角色操作、同步拟音和逐场验收"
+  default_prompt: "使用 $screenstory-director 将分场剧本制作成可复用的屏幕电影工程，并检查动作、视角和音画同步。"
+
+policy:
+  allow_implicit_invocation: true
